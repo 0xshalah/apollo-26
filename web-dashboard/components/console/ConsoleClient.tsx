@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useReducer } from 'react';
+import Link from 'next/link';
 import { AppShell, type ShellSection } from '@/components/AppShell';
 import { Chip } from '@/components/Panel';
 import { AuditLedger } from '@/components/console/AuditLedger';
@@ -128,7 +129,11 @@ export function ConsoleClient() {
             {disconnected && state.connection.kind !== 'connecting' ? (
               <p role="alert" className="rounded-card border border-bad bg-bad-soft p-3 text-sm text-ink">
                 DISCONNECTED from the daemon. Values shown are the last received and marked STALE. Open this page from the
-                daemon (http://127.0.0.1) to connect.
+                daemon (http://127.0.0.1) to connect. For the one-click simulation, open the{' '}
+                <Link href="/demo/" className="underline underline-offset-2">
+                  browser demo
+                </Link>
+                .
               </p>
             ) : null}
 

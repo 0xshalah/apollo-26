@@ -427,7 +427,7 @@ export function DemoClient() {
       : closed
         ? 'This COMMAND is closed. Send a new COMMAND to start again.'
         : executed
-          ? 'Done. Try a replay, a forged frame, another AUTH for the same COMMAND, or execute again.'
+          ? 'Done. Try a replay, a forged frame, another AUTH for the same COMMAND, or execute again. Reset the mission to try a tampered plan again.'
           : lastCode === 'AUTH_REQUIRED' && !authSent
             ? 'The gate wants an operator AUTH. Send it, then inspect, plan, and execute again.'
             : !inspected

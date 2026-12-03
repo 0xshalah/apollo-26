@@ -119,10 +119,12 @@ export function LandingMotion({ children }: { children: ReactNode }) {
         }
 
         // Manifesto: words brighten as the paragraph scrolls through the viewport.
+        // The resting state must still meet WCAG 1.4.3 for large text (>= 3:1):
+        // 0.16 measured ~1.5:1, so axe flagged all 47 words before the reveal.
         for (const block of gsap.utils.toArray<HTMLElement>('[data-manifesto]', node)) {
           gsap.fromTo(
             block.querySelectorAll('[data-word]'),
-            { opacity: 0.16 },
+            { opacity: 0.45 },
             {
               opacity: 1,
               ease: 'none',
@@ -169,7 +171,10 @@ export function LandingMotion({ children }: { children: ReactNode }) {
             invalidateOnRefresh: true,
           },
         });
-        gsap.set(steps, { opacity: 0.38 });
+        // Inactive stages stay readable: dimming the muted 12-14px copy to 0.75
+        // measured 4.36:1 (axe needs 4.5:1); 0.85 clears it and the glow still
+        // marks the active stage.
+        gsap.set(steps, { opacity: 0.85 });
         gsap.set(glows, { opacity: 0 });
         tl.set(packet, { autoAlpha: 1 });
         if (fill) tl.fromTo(fill, { scaleX: 0 }, { scaleX: 1, duration: steps.length, transformOrigin: 'left center' }, 0);
