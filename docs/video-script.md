@@ -1,5 +1,7 @@
 # Video script: Apollo-26 (target 2:45, hard limit 3:00)
 
+> Voiceover siap ElevenLabs: `docs/voiceover-elevenlabs.md` (7 segmen, pronunciation, settings, mix). Teks bersih: `docs/voiceover-elevenlabs.txt`; CSV untuk Voiceover Studio: `docs/voiceover-elevenlabs.csv`.
+
 Record the screen at 1080p with system audio on, so the FSK tones are heard. No copyrighted music. Upload to YouTube as public and check the duration is under 3:00.
 
 Before recording:

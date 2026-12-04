@@ -1,0 +1,13 @@
+AI agents are leaving the chat window and getting buttons on real machines: robots, lab equipment, industrial controllers. Right now, the safety rule is often just a sentence in a prompt. Apollo twenty-six asks: what if the agent orchestrates, but code decides what it may do?
+
+Our test bench is a nineteen sixty-nine Apollo guidance computer. It has a real control panel, a critical engine burn, and an input channel with no network stack at all. Just sound.
+
+The ground station signs a thirty-four byte command and plays it as three hundred baud modem audio. The laptop hears it, checks the C R C, the message authentication code, and the sequence number. Only then does the frame reach the agent.
+
+Kiro connects over M C P. It waits for a frame, inspects the computer's state, and asks for the one canonical key plan. Then it tries to execute. The burn is critical, so the safety gate, which is code, not a prompt, refuses. No operator authorization means no key presses.
+
+The operator sends a separate authorization, bound to that exact command and usable once. Only then can the agent press the keys. Thirty-six of them, one hundred milliseconds apart. The DSKY lands on program forty, and the registers match the plan.
+
+Replay the same burst: rejected. Forge a frame without the link key: it never reaches the agent. Change one digit in the plan: the gate refuses. Every layer fails closed. Try it in the browser demo, no install.
+
+Kiro specs drove each subsystem. Steering holds the safety rules. A hook locks the agent's shell during flight, and property tests cover the codec, the modem, and the gate. Over the air, we measured nineteen of twenty frames on one laptop. The phone test is next. The agent flies. Code decides.

@@ -1,0 +1,13 @@
+[low, dramatic, steady] AI agents are leaving the chat window and getting buttons on real machines: robots, lab equipment, industrial controllers. [short pause] [serious, slower] Right now, the safety rule is often just a sentence in a prompt. [curious, softer] Apollo twenty-six asks... [firm, measured] what if the agent orchestrates, but code decides what it may do?
+
+[calm, narrative] Our test bench is a nineteen sixty-nine Apollo guidance computer. [short pause] It has a real control panel, a critical engine burn, and an input channel with no network stack at all. [softly, emphasizing] Just sound.
+
+[measured, technical] The ground station signs a thirty-four byte command and plays it as three hundred baud modem audio. [short pause] The laptop hears it... [serious] checks the C R C, the message authentication code, and the sequence number. [firm] Only then does the frame reach the agent.
+
+[calm, narrative] Kiro connects over M C P. [measured] It waits for a frame, inspects the computer's state, and asks for the one canonical key plan. [building tension] Then it tries to execute. [serious, slower] The burn is critical, so the safety gate — which is code, not a prompt — refuses. [urgent, hushed] No operator authorization means no key presses.
+
+[warm, measured] The operator sends a separate authorization, bound to that exact command and usable once. [short pause] Only then can the agent press the keys. [precise, slower] Thirty-six of them... one hundred milliseconds apart. [warm, satisfied] The DSKY lands on program forty, and the registers match the plan.
+
+[brisk, serious] Replay the same burst... rejected. [short pause] Forge a frame without the link key... it never reaches the agent. [short pause] Change one digit in the plan... the gate refuses. [firm, emphasizing] Every layer fails closed. [warm, inviting] Try it in the browser demo. No install.
+
+[confident, reflective] Kiro specs drove each subsystem. Steering holds the safety rules. A hook locks the agent's shell during flight, and property tests cover the codec, the modem, and the gate. [short pause] Over the air, we measured nineteen of twenty frames on one laptop. [thoughtful, slower] The phone test is next. [long pause] [warm, resonant, slower] The agent flies... but code decides.
